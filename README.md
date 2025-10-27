@@ -68,20 +68,20 @@ spring:
       mail.smtp.starttls.enable: true
 
 ### 3️⃣ Start Services
-Run Notification Service (Consumer) first:
+**Run Notification Service** (Consumer) first:
 
-cd notification-service
+cd **notification-service**
 mvn spring-boot:run
 
-Then run Producer Service:
+Then run **Producer Service**:
 
-cd ../user-service
+cd **../user-service**
 mvn spring-boot:run
 
 
 ### 4️⃣ Trigger a Notification
 
-Send a POST request to the Producer:
+**Send a POST request to the Producer**:
 
 curl -X POST http://localhost:8080/api/v1/notify/email \
   -H "Content-Type: application/json" \
